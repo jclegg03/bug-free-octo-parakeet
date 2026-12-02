@@ -20,3 +20,24 @@ They tell the main device which team controls the zone which updates the counter
 The main goal of my project is to help my brother create a website to sell his product.
 We will need a couple things.
 We want to keep track of reviews, and sales.
+
+Below is the ERD for the data we will need to store:
+
+Here is the system design sketch:
+
+Here is what I want the UI to look like:
+
+My main goals are to
+1. Setup the infrastructure for the website using IAC so my brother can have it on his AWS account
+2. Keep operational costs at a minimum by using Lambda functions for the backend and a free database option, and cloudformation for the frontend.
+
+My plans for each day up until the 10th:
+Dec 2: make designs and turn in initial design assignment
+Dec 3: Setup supabase db free tier
+Dec 4: Start backend to query db securely
+Dec 5: Finish backend
+Dec 6: Start frontend
+Dec 7: Finish frontend
+Dec 8: Setup IAC and deploy
+Dec 9: Test app e2e
+Dec 10: Make adjustments based on feedback
