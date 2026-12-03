@@ -22,7 +22,7 @@ We will need a couple things.
 We want to keep track of reviews, and sales.
 
 Below is the ERD for the data we will need to store:
-[ERD](ERD.png)
+![ERD](ERD.png)
 Here is the system design sketch:
 
 Here is what I want the UI to look like:
