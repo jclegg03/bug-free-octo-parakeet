@@ -34,8 +34,8 @@ My main goals are to
 
 My plans for each day up until the 10th:
 
-- [ ] Dec 2: make designs and turn in initial design assignment
-- [ ] Dec 3: Setup supabase db free tier
+- [x] Dec 2: make designs and turn in initial design assignment
+- [x] Dec 3: Setup supabase db free tier
 - [ ] Dec 4: Start backend to query db securely
 - [ ] Dec 5: Finish backend
 - [ ] Dec 6: Start frontend
