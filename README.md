@@ -26,6 +26,7 @@ Below is the ERD for the data we will need to store:
 Here is the system design sketch:
 
 Here is what I want the UI to look like:
+![UI](ui.png)
 
 My main goals are to
 1. Setup the infrastructure for the website using IAC so my brother can have it on his AWS account
