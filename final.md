@@ -29,6 +29,8 @@ My project doesn't integrate with AI yet.
 If this gained a ton of traction, having AI summaries of reviews would be helpful so we know what people like/dislike.
 
 ## How I used AI to build
+I used AI to help me build my front-end and backend faster.
+I also used it to help me setup my infrastructure and guide me through deploying my db.
 
 
 ## Why this project is interesting to me
