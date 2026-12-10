@@ -4,7 +4,7 @@
 | 11/17 | initial creation  | 0 |
 
 
-I will work with my brother to deploy a website for him to market and hopefully sell his battle brick.
+I will worked with my brother to help him develop his battle brick.
 The battle brick is an arduino board with a small display and some buttons, and a rechargable battery. 
 The display shows things like what each button does and allows users to select the gamemode.
 The game screen has things like point tracking, timers, and progress bars.
@@ -17,9 +17,11 @@ In the battle brick, we replicate this by having multiple devices connected to t
 Each sattelite device has a button which flips the zone from one team to the other.
 They tell the main device which team controls the zone which updates the counter.
 
-The main goal of my project is to help my brother create a website to sell his product.
+The main goal of my project is to help him continue to develop the code and eventually make a website to sell it.
 We will need a couple things.
 We want to keep track of reviews, and sales.
+From the final presentations, I also got the idea to keep track of suggestions like new gamemodes.
+We will also need to find a way to push updates to customers.
 
 Below is the ERD for the data we will need to store:
 ![ERD](ERD.png)
@@ -29,17 +31,6 @@ Here is what I want the UI to look like:
 ![UI](ui.png)
 
 My main goals are to
+1. Refine the code and help my brother continue to build the battle brick.
 1. Setup the infrastructure for the website using IAC so my brother can have it on his AWS account
-2. Keep operational costs at a minimum by using Lambda functions for the backend and a free database option, and cloudformation for the frontend.
-
-My plans for each day up until the 10th:
-
-- [x] Dec 2: make designs and turn in initial design assignment
-- [x] Dec 3: Setup supabase db free tier
-- [ ] Dec 4: Start backend to query db securely
-- [ ] Dec 5: Finish backend
-- [ ] Dec 6: Start frontend
-- [ ] Dec 7: Finish frontend
-- [ ] Dec 8: Setup IAC and deploy
-- [ ] Dec 9: Test app e2e
-- [ ] Dec 10: Make adjustments based on feedback
+1. Keep operational costs at a minimum by using Lambda functions for the backend and a free database option, and cloudformation for the frontend.
