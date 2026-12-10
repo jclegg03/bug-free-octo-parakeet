@@ -32,7 +32,7 @@
 12/10	|Collaboration report	|0.1066666667
 
 
-I will worked with my brother to help him develop his battle brick.
+I will work with my brother to help him develop his battle brick.
 The battle brick is an arduino board with a small display and some buttons, and a rechargable battery. 
 The display shows things like what each button does and allows users to select the gamemode.
 The game screen has things like point tracking, timers, and progress bars.
