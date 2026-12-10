@@ -1,7 +1,35 @@
 # bug-free-octo-parakeet
 | Date | What|  Hours |
 | ------------- | ---| ------------- |
-| 11/17 | initial creation  | 0 |
+|9/6	|debug KotH|	0.9833333333
+9/14	|seperate gamemodes into files |	2.15
+9/19	|Plan financing	|0.65
+9/22	|Debug acceleration checks	|0.7833333333
+10/3	|Debug win screen conditions	|0.9166666667
+10/7	|Debug Brick UI	|0.95
+10/8	|More Brick UI debugging	|0.8166666667
+10/18	|Review sales pitch	|0.75
+10/29	|Reduce memory usage	|1.333333333
+11/5	|Research customers|	0.6833333333
+11/18	|In Class Coloboration	|1.25
+11/19	|Initial website Setup	|0.6666666667
+11/19	|AWS troubleshooting|	0.5
+11/30	|In Class Coloboration	|1.25
+12/1	|Web setup and AWS	|1.591666667
+12/1	|Plan building a demo brick|	0.3188888889
+12/1	|Project description	|0.2858333333
+12/3	|In Class Coloboration	|1.25
+12/3	|Design	web |0.985
+12/7	|In Class Coloboration	|1.183333333
+12/7	|Finish initial submission|	0.3055555556
+12/7	|Draft Coloboration doc|	0.06944444444
+12/7	|Payment API research/web planning|	0.4275
+12/7	|Work on the webpage	|0.245
+12/8	|photo for homepage|	0.2333333333
+12/8	|Slideshow	|0.7783333333
+12/8	|Plan remainder of project|	0.05
+12/9	|In Class Coloboration	|1.316666667
+12/10	|Collaboration report	|0.1066666667
 
 
 I will worked with my brother to help him develop his battle brick.
