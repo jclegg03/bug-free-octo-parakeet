@@ -1,6 +1,3 @@
-What did you learn? (at least 3 key learnings)
-How did you use AI to build your project?
-
 ## Summary
 I helped my brother build the code for his Battle Brick, a small box with buttons and a display that people can use to simulate video games during nerf wars.
 I also started working on a website to help sell the Battle Brick.
@@ -17,6 +14,15 @@ Here is a demo:
 [video](video.link)
 
 ## What I learned
+### Terraform
+I used terraform to manage the AWS API gateway and Lambda provisioning.
+I became curious how large teams manage terrafrom since I always used --profile project so that things got deployed to the AWS account for this project, not my work one.
+I learned that big teams usually end up configuring terraform so that individual devs have read access to AWS.
+They usually will also have 2 CI roles.
+One with read-only access to run terraform plan so the output can be reviewed.
+Another with full access to create the resources once a pr gets merged in.
+They will also usually lock the state so no one can modify it while the deployment is happening.
+This prevents a race condition where 2 states overwrite each other and both deployments fail.
 
 ## AI integration
 My project doesn't integrate with AI yet.
