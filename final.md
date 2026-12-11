@@ -1,7 +1,10 @@
 ## Summary
 I helped my brother build the code for his Battle Brick, a small box with buttons and a display that people can use to simulate video games during nerf wars.
 I also started working on a website to help sell the Battle Brick.
-![!TODO] Add more about what I did on the website
+I was able to get through setting up supabase and configuring a backend to store reviews.
+The frontend isn't deployed yet due to some issues with setting up a new AWS account for my brother.
+We did buy the domain we want and have a cdn setup.
+Github pages isn't free for private repos, so we can't host it there.
 
 ## Diagrams
 Here is a final image of the database I made to store data:
