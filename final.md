@@ -4,8 +4,10 @@ I also started working on a website to help sell the Battle Brick.
 ![!TODO] Add more about what I did on the website
 
 ## Diagrams
-Here is a final diagram of the database I made to store data:
-![diagram](link)
+Here is a final image of the database I made to store data:
+![schema](schema.png)
+It is currently only storing reviews and doesn't keep track of users.
+In the future, I will add the users table so users are linked to their review and can only review once/product.
 
 The Brick also stores data like user settings, but it does so very simply using a struct and the arduino's limited persistent memory.
 
