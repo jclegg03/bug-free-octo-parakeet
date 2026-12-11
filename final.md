@@ -11,7 +11,7 @@ The Brick also stores data like user settings, but it does so very simply using 
 
 ## Demo
 Here is a demo:
-[video](video.link)
+![video](video.mov)
 
 ## What I learned
 ### Terraform
