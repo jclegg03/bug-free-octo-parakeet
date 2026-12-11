@@ -30,6 +30,22 @@
 12/8	|Plan remainder of project|	0.05
 12/9	|In Class Coloboration	|1.316666667
 12/10	|Collaboration report	|0.1066666667
+12/10|	Update end report	|0.2305555556
+12/10	|Final report draft|	0.4113888889
+12/10|	Website frontend	|0.7069444444
+12/10	|Plan time|	0.06083333333
+12/10|	Attempt domain transfer	|0.1175
+12/10	|Initial backend	|0.2125
+12/10|	Review Claude's backend	|0.2283333333
+12/10	|Look into libraries that will work on arduino	|1.214722222
+12/10|	Research Terraform	|0.2241666667
+12/10	|Create terraform files	|0.2211111111
+12/10|	Add a way to write a review	|0.2708333333
+12/10	|Start working on db	|0.5433333333
+12/10|	verified the db connection	|0.1658333333
+12/10	|Debuged the settings storage	|2.075555556
+12/10|	made small video of website	|0.2338888889
+12/10	|write final report	|0.5166666667
 
 
 I will work with my brother to help him develop his battle brick.
